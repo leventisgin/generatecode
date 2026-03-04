@@ -1,0 +1,15 @@
+C:\Users\levent\Desktop\generatecode\src\GenerateCode\bin\Debug\net8.0\GenerateCode.exe
+C:\Users\levent\Desktop\generatecode\src\GenerateCode\bin\Debug\net8.0\GenerateCode.deps.json
+C:\Users\levent\Desktop\generatecode\src\GenerateCode\bin\Debug\net8.0\GenerateCode.runtimeconfig.json
+C:\Users\levent\Desktop\generatecode\src\GenerateCode\bin\Debug\net8.0\GenerateCode.dll
+C:\Users\levent\Desktop\generatecode\src\GenerateCode\bin\Debug\net8.0\GenerateCode.pdb
+C:\Users\levent\Desktop\generatecode\src\GenerateCode\obj\Debug\net8.0\GenerateCode.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\levent\Desktop\generatecode\src\GenerateCode\obj\Debug\net8.0\GenerateCode.AssemblyInfoInputs.cache
+C:\Users\levent\Desktop\generatecode\src\GenerateCode\obj\Debug\net8.0\GenerateCode.AssemblyInfo.cs
+C:\Users\levent\Desktop\generatecode\src\GenerateCode\obj\Debug\net8.0\GenerateCode.csproj.CoreCompileInputs.cache
+C:\Users\levent\Desktop\generatecode\src\GenerateCode\obj\Debug\net8.0\GenerateCode.sourcelink.json
+C:\Users\levent\Desktop\generatecode\src\GenerateCode\obj\Debug\net8.0\GenerateCode.dll
+C:\Users\levent\Desktop\generatecode\src\GenerateCode\obj\Debug\net8.0\refint\GenerateCode.dll
+C:\Users\levent\Desktop\generatecode\src\GenerateCode\obj\Debug\net8.0\GenerateCode.pdb
+C:\Users\levent\Desktop\generatecode\src\GenerateCode\obj\Debug\net8.0\GenerateCode.genruntimeconfig.cache
+C:\Users\levent\Desktop\generatecode\src\GenerateCode\obj\Debug\net8.0\ref\GenerateCode.dll
